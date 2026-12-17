@@ -4772,8 +4772,8 @@ async function moveSlotFiles(dir, srcNum, dstNum) {
 }
 
 // Build the set of non-dominated import options for a file of length
-// `frames` (stereo frames @ SAMPLE_RATE). Each option is one of the six
-// firmware-supported output tiers — stereo/mono × short/long/stream —
+// `frames` (stereo frames @ SAMPLE_RATE). Each option is one of the five
+// firmware-supported output tiers — stereo/mono × short/long, stereo stream —
 // but tiers that would be strictly worse than another for this file are
 // omitted (e.g., stereo stream is hidden when stereo long can hold the
 // full file without loss). Every returned card carries a `process` in
@@ -4829,15 +4829,8 @@ function buildImportCards(frames) {
             process: { mono: true, trimFrames: Math.min(frames, LIVE_MONO_LONG_FRAMES) },
         });
     }
-    // Mono stream (play-only). Only useful when file exceeds mono-long.
-    if (frames > LIVE_MONO_LONG_FRAMES) {
-        push({
-            channel: 'Mono', cap: 'stream',
-            outFrames: frames,
-            overdub: false, undo: false,
-            process: { mono: true, stream: true, trimFrames: frames },
-        });
-    }
+    // Mono stream: NOT offered. Firmware can't play `_mono_stream.raw`.
+    // Files past the mono-long cap still get Stereo stream (full length).
 
     // Sort: full-length options first, then by feature count (overdub +
     // undo), then by output length (longer first), then stereo over mono

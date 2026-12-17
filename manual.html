@@ -228,8 +228,8 @@
         <div class="man-cover-logo"></div>
         <div class="man-kicker">Looper Workstation</div>
         <h1>Owners Manual</h1>
-        <p>Stereo looper with tape-style speed and reverse, time-stretch, undo, a lo-fi Crush effect, and 99 memory slots on a microSD card.</p>
-        <div class="man-kicker">Firmware 1.6.6 &nbsp;·&nbsp; TwoSeam Effects</div>
+        <p>Stereo looper with tape-style speed and reverse, undo, a lo-fi Crush effect, and 99 memory slots on a microSD card.</p>
+        <div class="man-kicker">Firmware 1.6.7 &nbsp;·&nbsp; TwoSeam Effects</div>
         <a class="man-pdf" href="Assets/Cycles-Owners-Manual.pdf" download>Download PDF</a>
     </div>
 </div>
@@ -246,17 +246,16 @@
         <li><a href="#undo"><span class="n">06</span>Undo / redo</a></li>
         <li><a href="#oneshot"><span class="n">07</span>One-shot</a></li>
         <li><a href="#speed"><span class="n">08</span>Speed &amp; direction</a></li>
-        <li><a href="#stretch"><span class="n">09</span>Time-stretch</a></li>
-        <li><a href="#signal"><span class="n">10</span>Level &amp; Crush</a></li>
-        <li><a href="#memory"><span class="n">11</span>Memory slots</a></li>
-        <li><a href="#menu"><span class="n">12</span>Menu</a></li>
-        <li><a href="#fx2"><span class="n">13</span>FX2 mode</a></li>
-        <li><a href="#leds"><span class="n">14</span>LED guide</a></li>
-        <li><a href="#display"><span class="n">15</span>Display guide</a></li>
-        <li><a href="#card"><span class="n">16</span>The microSD card</a></li>
-        <li><a href="#webapp"><span class="n">17</span>Data Manager web app</a></li>
-        <li><a href="#trouble"><span class="n">18</span>Troubleshooting</a></li>
-        <li><a href="#specs"><span class="n">19</span>Specifications</a></li>
+        <li><a href="#signal"><span class="n">09</span>Level &amp; Crush</a></li>
+        <li><a href="#memory"><span class="n">10</span>Memory slots</a></li>
+        <li><a href="#menu"><span class="n">11</span>Menu</a></li>
+        <li><a href="#fx2"><span class="n">12</span>FX2 mode</a></li>
+        <li><a href="#leds"><span class="n">13</span>LED guide</a></li>
+        <li><a href="#display"><span class="n">14</span>Display guide</a></li>
+        <li><a href="#card"><span class="n">15</span>The microSD card</a></li>
+        <li><a href="#webapp"><span class="n">16</span>Data Manager web app</a></li>
+        <li><a href="#trouble"><span class="n">17</span>Troubleshooting</a></li>
+        <li><a href="#specs"><span class="n">18</span>Specifications</a></li>
     </ul>
 </div>
 
@@ -282,7 +281,7 @@
 
     <ul class="callouts">
         <li><span class="num">1</span><div><span class="ttl">MEMORY display</span>Two digits. Normally shows the current memory slot (01–99). Also shows knob values, the record timer, and short codes. See <a href="#display">Display guide</a>.</div></li>
-        <li><span class="num">2</span><div><span class="ttl">BANK encoder (turn + push)</span>Turn to pick a memory slot. Click to load and save. Hold and turn for time-stretch. Hold 2 seconds for the menu.</div></li>
+        <li><span class="num">2</span><div><span class="ttl">BANK encoder (turn + push)</span>Turn to pick a memory slot. Click to load and save. Hold 2 seconds for the menu.</div></li>
         <li><span class="num">3</span><div><span class="ttl">SPEED toggle — FULL / HALF</span>Tape-style speed. Tempo and pitch move together. Display shows <span class="seg">FS</span> or <span class="seg">HS</span> when flipped.</div></li>
         <li><span class="num">4</span><div><span class="ttl">DIRECTION toggle — FWD / REV</span>Plays the loop forward or backward. Display shows <span class="seg">FF</span> or <span class="seg">rr</span>.</div></li>
         <li><span class="num">5</span><div><span class="ttl">EFFECT toggle — ONE / UNDO</span>Chooses what the EFFECT footswitch does: one-shot or undo/redo. Display shows <span class="seg">1S</span> or <span class="seg">Ur</span>. It also sets the maximum loop length — see <a href="#length">Loop length</a>.</div></li>
@@ -297,7 +296,7 @@
 
     <div class="note">
         <span class="lbl">Note</span>
-        <p>The TRIGGER and BASS legends between the footswitches are reserved. They are not active in firmware 1.6.6.</p>
+        <p>The TRIGGER and BASS legends between the footswitches are reserved. They are not active in firmware 1.6.7.</p>
     </div>
 </div>
 
@@ -453,7 +452,6 @@
     <ul>
         <li>The change is instant.</li>
         <li>A loaded memory slot treats the SPEED position at load time as normal.</li>
-        <li>SPEED is ignored while <a href="#stretch">time-stretch</a> is on.</li>
     </ul>
     <h3>Direction</h3>
     <ul>
@@ -462,44 +460,9 @@
     </ul>
 </div>
 
-<!-- ── 09 Time-stretch ───────────────────────────────────────────────────── -->
-<div class="module pg" id="stretch">
-    <div class="module-code">09 · Time-Stretch</div>
-    <p>Changes the tempo <strong>without</strong> changing the pitch.</p>
-    <ol class="steps">
-        <li>While a loop is playing forward, press and hold the <strong>BANK</strong> encoder.</li>
-        <li>Start turning within 2 seconds. (If you wait, the menu opens instead.)</li>
-        <li>Clockwise = faster. Counter-clockwise = slower. Nine steps each way, about 8% per step.</li>
-        <li>Let go. The new tempo stays.</li>
-    </ol>
-    <ul>
-        <li>Display: <span class="seg"> 1</span>–<span class="seg"> 9</span> faster, <span class="seg">-1</span>–<span class="seg">-9</span> slower, <span class="seg">00</span> normal.</li>
-        <li>Full range: half tempo to double tempo.</li>
-        <li>To turn it off: hold the encoder, turn back to <span class="seg">00</span>, let go.</li>
-        <li>A new recording, clearing, or loading a slot also resets it.</li>
-        <li>Not available in reverse (red flash) or on stream slots.</li>
-    </ul>
-
-    <h3>Bake — make the new tempo permanent</h3>
-    <ul>
-        <li>With stretch on, tap <strong>REC/DUB</strong>.</li>
-        <li>The pedal rewrites the loop at the new tempo and goes straight into overdub. No gap in the sound.</li>
-        <li>What you play during the bake is kept.</li>
-        <li>The new loop takes over at the next loop start. Stretch returns to <span class="seg">00</span>.</li>
-        <li>REC taps are ignored until that happens.</li>
-    </ul>
-    <div class="note warn">
-        <span class="lbl">Good to know</span>
-        <ul>
-            <li><strong>A bake cannot be undone.</strong> Save to a slot first if you want the original.</li>
-            <li>Bake needs the loop — before and after — to fit in 1:30 stereo / 3:00 mono. If not, REC just starts a normal overdub at the original tempo.</li>
-        </ul>
-    </div>
-</div>
-
-<!-- ── 10 Level & Crush ──────────────────────────────────────────────────── -->
+<!-- ── 09 Level & Crush ──────────────────────────────────────────────────── -->
 <div class="module keep" id="signal">
-    <div class="module-code">10 · Level &amp; Crush</div>
+    <div class="module-code">09 · Level &amp; Crush</div>
     <h3>Level</h3>
     <ul>
         <li>Loop volume, silent to full. Your live signal is not affected.</li>
@@ -518,9 +481,9 @@
     </div>
 </div>
 
-<!-- ── 11 Memory slots ───────────────────────────────────────────────────── -->
+<!-- ── 10 Memory slots ───────────────────────────────────────────────────── -->
 <div class="module pg" id="memory">
-    <div class="module-code">11 · Memory Slots</div>
+    <div class="module-code">10 · Memory Slots</div>
     <p>99 slots on the microSD card. Turn <strong>BANK</strong> to choose one. Every encoder click gives a short blue flash.</p>
 
     <h3>Load a slot</h3>
@@ -552,16 +515,16 @@
     <p>Long tracks (backing tracks, full songs) loaded with the web app play straight from the card.</p>
     <ul>
         <li>Any length. Load almost instantly.</li>
-        <li>Play-only: no overdub, no undo, no save, no time-stretch.</li>
+        <li>Play-only: no overdub, no undo, no save.</li>
         <li>REC/DUB = play. STOP = stop and rewind.</li>
         <li>EFFECT toggle on UNDO: the EFFECT footswitch is <strong>pause / resume</strong>.</li>
         <li>SPEED, DIRECTION, and one-shot work. Expect a brief gap when flipping direction or re-triggering.</li>
     </ul>
 </div>
 
-<!-- ── 12 Menu ───────────────────────────────────────────────────────────── -->
+<!-- ── 11 Menu ───────────────────────────────────────────────────────────── -->
 <div class="module pg" id="menu">
-    <div class="module-code">12 · Menu</div>
+    <div class="module-code">11 · Menu</div>
     <p>Every setting is one move: <span class="tag-hold">hold</span> a footswitch, <span class="tag-move">move</span> a control. The display and LEDs show the result right away.</p>
 
     <h3>Getting in and out</h3>
@@ -589,9 +552,9 @@
     <p>Memory slots and the Mode A/B choice are not touched.</p>
 </div>
 
-<!-- ── 13 FX2 mode ───────────────────────────────────────────────────────── -->
+<!-- ── 12 FX2 mode ───────────────────────────────────────────────────────── -->
 <div class="module keep" id="fx2">
-    <div class="module-code">13 · FX2 Mode</div>
+    <div class="module-code">12 · FX2 Mode</div>
     <p>Turns the STOP footswitch into a second effect switch. Turn on in the menu (C3).</p>
     <h3>STOP footswitch in FX2 mode</h3>
     <ul>
@@ -621,9 +584,9 @@
     <p>If both footswitches are set to classic, the pedal splits them: the one you just set becomes one-shot, the other becomes undo/redo.</p>
 </div>
 
-<!-- ── 14 LED guide ──────────────────────────────────────────────────────── -->
+<!-- ── 13 LED guide ──────────────────────────────────────────────────────── -->
 <div class="module pg" id="leds">
-    <div class="module-code">14 · LED Guide</div>
+    <div class="module-code">13 · LED Guide</div>
     <div class="tbl-wrap"><table>
         <tr><th>You see</th><th>It means</th></tr>
         <tr><td><span class="led off"></span>Off</td><td>Empty. No loop.</td></tr>
@@ -653,14 +616,13 @@
         <li>Nothing to save, or the save failed.</li>
         <li>Overdub tried on a stream slot.</li>
         <li>Undo tried on a loop that is too long.</li>
-        <li>Time-stretch tried in reverse.</li>
         <li>Menu settings could not be stored.</li>
     </ul>
 </div>
 
-<!-- ── 15 Display guide ──────────────────────────────────────────────────── -->
+<!-- ── 14 Display guide ──────────────────────────────────────────────────── -->
 <div class="module keep" id="display">
-    <div class="module-code">15 · Display Guide</div>
+    <div class="module-code">14 · Display Guide</div>
     <div class="tbl-wrap"><table>
         <tr><th>Display</th><th>Meaning</th></tr>
         <tr><td><span class="seg">01</span>–<span class="seg">99</span> steady</td><td>Current memory slot</td></tr>
@@ -668,7 +630,6 @@
         <tr><td>Counting up</td><td>Record time in seconds. Blinking number = minutes.</td></tr>
         <tr><td><span class="seg">15</span> → <span class="seg">00</span></td><td>Seconds left before the length limit</td></tr>
         <tr><td><span class="seg"> 0</span> … <span class="seg">00</span></td><td>Knob value, 0 to 100</td></tr>
-        <tr><td><span class="seg"> 3</span> / <span class="seg">-3</span> / <span class="seg">00</span></td><td>Time-stretch step</td></tr>
         <tr><td><span class="seg">FS</span> <span class="seg">HS</span></td><td>Full speed / half speed</td></tr>
         <tr><td><span class="seg">FF</span> <span class="seg">rr</span></td><td>Forward / reverse</td></tr>
         <tr><td><span class="seg">1S</span> <span class="seg">Ur</span></td><td>One-shot / undo-redo</td></tr>
@@ -678,9 +639,9 @@
     </table></div>
 </div>
 
-<!-- ── 16 microSD card ───────────────────────────────────────────────────── -->
+<!-- ── 15 microSD card ───────────────────────────────────────────────────── -->
 <div class="module keep" id="card">
-    <div class="module-code">16 · The microSD Card</div>
+    <div class="module-code">15 · The microSD Card</div>
     <ul>
         <li>Format: <strong>FAT32</strong>. Name the card <strong>CYCLES</strong> (the web app checks the name).</li>
         <li>Insert before power-on. Swapping cards while running is not supported — power off first.</li>
@@ -698,9 +659,9 @@
     <p>Audio is stored as raw 24-bit, 48 kHz. Use the web app to get loops in and out — don't rename files by hand. Don't use slot 00.</p>
 </div>
 
-<!-- ── 17 Web app ────────────────────────────────────────────────────────── -->
+<!-- ── 16 Web app ────────────────────────────────────────────────────────── -->
 <div class="module pg" id="webapp">
-    <div class="module-code">17 · Data Manager Web App</div>
+    <div class="module-code">16 · Data Manager Web App</div>
     <p><a href="index.html">cycleslooper.com</a> manages the card from your computer. Use desktop <strong>Chrome</strong> or <strong>Edge</strong>. Phones can only preview the stock tracks.</p>
     <h3>Connect</h3>
     <ul>
@@ -723,7 +684,7 @@
     </table></div>
     <div class="note warn">
         <span class="lbl">Important</span>
-        <p>For long tracks choose <strong>stereo stream</strong>. Firmware 1.6.6 cannot play mono stream files — the slot will look empty on the pedal.</p>
+        <p>For long tracks choose <strong>stereo stream</strong>. The pedal can't play mono stream files, so the web app no longer offers them.</p>
     </div>
     <h3>Memory slots</h3>
     <ul>
@@ -743,34 +704,31 @@
     </ul>
 </div>
 
-<!-- ── 18 Troubleshooting ────────────────────────────────────────────────── -->
+<!-- ── 17 Troubleshooting ────────────────────────────────────────────────── -->
 <div class="module pg" id="trouble">
-    <div class="module-code">18 · Troubleshooting</div>
+    <div class="module-code">17 · Troubleshooting</div>
     <div class="tbl-wrap"><table>
         <tr><th>Problem</th><th>Try this</th></tr>
         <tr><td>Red flash on every save and load</td><td>Card missing or not seated. Power off, re-seat the card, power on.</td></tr>
         <tr><td>All LEDs red + <span class="seg">00</span> at start-up</td><td>Card could not be read. Check it is FAT32.</td></tr>
-        <tr><td>A slot loaded from the web app looks empty</td><td>It may be a mono stream, or longer than 3:00 stereo / 6:00 mono. Re-import as stereo stream.</td></tr>
+        <tr><td>A slot loaded from the web app looks empty</td><td>It may be an old mono stream file, or longer than 3:00 stereo / 6:00 mono. Re-import as stereo stream.</td></tr>
         <tr><td>Undo gives a red flash</td><td>The loop is over 1:30 stereo / 3:00 mono. Record with the EFFECT toggle on UNDO to stay in range.</td></tr>
         <tr><td>All LEDs are dark but audio works</td><td>LED brightness (menu B3) is at 0. Enter the menu, hold EFFECT, turn CRUSH.</td></tr>
-        <tr><td>Encoder hold opens the menu instead of stretch</td><td>Start turning sooner — within 2 seconds of pressing.</td></tr>
-        <tr><td>SPEED toggle does nothing</td><td>Time-stretch is on. Hold the encoder and turn back to <span class="seg">00</span>.</td></tr>
         <tr><td>Level or Crush changed after the menu</td><td>The knobs are live. Set them again.</td></tr>
         <tr><td>Loop gone after power-off</td><td>Normal. Save to a slot before unplugging.</td></tr>
         <tr><td>Hum or noise in a high-gain amp's FX loop</td><td>Try the pedal in front of the amp, or use an isolated power supply.</td></tr>
     </table></div>
 </div>
 
-<!-- ── 19 Specifications ─────────────────────────────────────────────────── -->
+<!-- ── 18 Specifications ─────────────────────────────────────────────────── -->
 <div class="module keep" id="specs">
-    <div class="module-code">19 · Specifications</div>
+    <div class="module-code">18 · Specifications</div>
     <div class="tbl-wrap"><table>
         <tr><td><strong>Audio</strong></td><td>Stereo in / stereo out, 48 kHz</td></tr>
         <tr><td><strong>Storage format</strong></td><td>24-bit PCM, raw, on microSD (FAT32)</td></tr>
         <tr><td><strong>Loop length</strong></td><td>1:30 / 3:00 stereo · 3:00 / 6:00 mono · streams unlimited</td></tr>
         <tr><td><strong>Memory slots</strong></td><td>99</td></tr>
         <tr><td><strong>Undo</strong></td><td>1 level</td></tr>
-        <tr><td><strong>Time-stretch</strong></td><td>½× to 2× tempo, ±9 steps, pitch preserved</td></tr>
         <tr><td><strong>Loop seam</strong></td><td>10 ms crossfade</td></tr>
         <tr><td><strong>Controls</strong></td><td>3 footswitches, 3 toggles, 2 knobs, push encoder</td></tr>
         <tr><td><strong>Indicators</strong></td><td>2-digit display, 8 RGB LEDs</td></tr>
