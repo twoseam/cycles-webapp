@@ -8,6 +8,7 @@ repo.
 ## What it is
 - Companion site + web app for the CYCLES looper pedal.
 - Live: https://cycleslooper.com (GitHub Pages, `main`, root). ~30 s rebuild.
+- `/hub` = private shortcut: redirects to the owner's project page (login needed). Not linked from the site, noindex. Don't remove.
 - Pages: `index.html` (app), `manual.html` (Owners Manual), `tutorial.html`,
   `shop.html`, `contact.html`, `v2.html`. Shared: `cycles-shared.css/js`.
 - Chromium only (File System Access). Firefox/Safari/mobile get the
