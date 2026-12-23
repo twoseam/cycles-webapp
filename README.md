@@ -1,2 +1,2 @@
-# Cycles_WebApp
+# cycles-webapp
 Web App for Cycles Looper Workstation   

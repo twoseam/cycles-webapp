@@ -2,8 +2,9 @@
 
 Public repo. Keep this file free of personal details, IDs, and anything
 secret. Full history in the private notes repo (`twoseam/claude-notes`,
-`projects/Cycles Looper/`). Firmware lives in the private `Cycles_Hardware`
-repo.
+`projects/Cycles Looper/`). Firmware lives in the private `cycles-pedal`
+repo. Working copies: `~/code/guitar/cycles/cycles-webapp` and
+`~/code/guitar/cycles/cycles-pedal`.
 
 ## What it is
 - Companion site + web app for the CYCLES looper pedal.
